@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cairo", system-ui, -apple-system, sans-serif;
+  --font-sans: "Tajawal", "Cairo", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-obsidian: #0b0e14;
+  --color-basalt: #121620;
+  --color-ash-panel: #171c28;
+  --color-magma: #f97316;
+  --color-ember: #ea580c;
+  --color-glow: #fbbf24;
+  --color-crust: #a4abb8;
+  --color-ivory: #f3efe9;
+}
+
+@layer base {
+  html {
+    direction: rtl;
+    scroll-behavior: smooth;
+    background-color: #0b0e14;
+    color: #f3efe9;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #0b0e14;
+    color: #f3efe9;
+    min-height: 100vh;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle volcanic museum surface (solid alpha instead of backdrop-filter over WebGL) */
+.museum-surface {
+  background-color: rgba(15, 19, 28, 0.9);
+  border: 1px solid rgba(255, 240, 224, 0.11);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.45);
+}
+
+.museum-surface-strong {
+  background-color: rgba(14, 18, 26, 0.95);
+  border: 1px solid rgba(255, 240, 224, 0.14);
+  box-shadow: 0 22px 56px rgba(0, 0, 0, 0.58);
+}
+
+.museum-hairline {
+  border-color: rgba(255, 240, 224, 0.09);
+}
+
+.lava-btn {
+  background-image: linear-gradient(135deg, #f97316 0%, #c2410c 100%);
+  color: #fffaf5;
+  box-shadow: 0 8px 24px rgba(249, 115, 22, 0.28);
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1), filter 180ms ease;
+}
+
+.lava-btn:hover {
+  filter: brightness(1.08);
+  box-shadow: 0 10px 28px rgba(249, 115, 22, 0.38);
+}
+
+.lava-btn:active {
+  transform: translateY(1px) scale(0.99);
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b0e14;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #273042;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #39465e;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

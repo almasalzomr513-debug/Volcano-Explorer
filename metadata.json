@@ -1,0 +1,6 @@
+{
+  "name": "مختبر البراكين التفاعلي",
+  "description": "منصة تعليمية تفاعلية ثلاثية الأبعاد لاستكشاف أنواع البراكين الأربعة، وتركيبها الداخلي عبر العرض المقطعي، ومحاكاة آليات ثورانها علمياً باللغة العربية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
